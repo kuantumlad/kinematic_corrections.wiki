@@ -1,4 +1,4 @@
-# Elastic 6 GeV with Proton in Central Detector
+# Elastic 6 GeV 
 
 Detect electron and proton, with proton in the central detector ( EB status tag). 
 
