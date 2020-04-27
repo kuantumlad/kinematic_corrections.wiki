@@ -37,5 +37,5 @@ Electron angle and momentum are defined in narrow kinematic range. We want to ch
 * &Theta;<sub>e</sub>
 * &Theta;<sub>p</sub>
 
-
+Resulting &Delta; P and &Delta; &Theta; found here <LINK ME> for electron and proton in CD.
 
