@@ -28,7 +28,7 @@ All events and those that pass and fail the &Delta; &Phi;<sub>ep</sub> cut are c
 
 Finally select elastic events to study momentum and angular dependence of &Delta;P<sub>e</sub>
 
-#Kinematic Coverage of 6 GeV Data
+# Kinematic Coverage of 6 GeV Data
 
 Electron angle and momentum are defined in narrow kinematic range. We want to check how consistently these are measured by looking at the difference in calculated and measured electron/proton momentum and angle. In this reaction we have sufficient information to calculate the momentum and proton using 
 * beam energy
@@ -37,5 +37,15 @@ Electron angle and momentum are defined in narrow kinematic range. We want to ch
 * &Theta;<sub>e</sub>
 * &Theta;<sub>p</sub>
 
+## Proton Central Detector Deltas 
 Resulting &Delta; P and &Delta; &Theta; found here <LINK ME> for electron and proton in CD.
+
+## Proton in Forward Detector Deltas
+
+# Before and After in CD
+Before applying the correction,the elastic peak is shifted in each sector.
+
+Insert picture here
+
+# Before and After in FD
 
