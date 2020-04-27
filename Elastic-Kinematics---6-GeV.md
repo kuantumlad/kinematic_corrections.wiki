@@ -2,4 +2,4 @@
 
 Detect electron and proton, with proton in the central detector ( EB status tag). 
 
-** 
+*
